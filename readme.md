@@ -48,11 +48,20 @@ I also run **VYRE**, a team focused on building digital products and development
 ## 📊 GitHub Overview
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Duke-Store&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Duke's GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Duke-Store&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages on GitHub" />
+
+  <img src="./profile/stats.svg" width="100%" alt="Duke's GitHub statistics" />
+
   <br/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=Duke-Store&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+
+  <img src="./profile/top-langs.svg" width="100%" alt="Most used languages on GitHub" />
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=Duke-Store&hide_border=true&theme=transparent" width="100%" alt="GitHub contribution streak" />
+
 </div>
+
+> Stats and language cards are generated automatically every day by GitHub Actions.
 
 ## 📬 Contact
 
